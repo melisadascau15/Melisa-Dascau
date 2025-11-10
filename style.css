@@ -1,0 +1,51 @@
+/* RESET & GLOBALE */
+html { scroll-behavior: smooth; }
+body { font-family: sans-serif; margin: 0; line-height: 1.5; background: #f4f4f4; color: #333; }
+h2 { color: #007bff; border-bottom: 2px solid #007bff; padding-bottom: 5px; }
+
+/* HEADER & NAVIGARE FIXĂ (Sticky) */
+header {
+    background: #34495e; color: white; padding: 20px 0; text-align: center;
+    position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+nav ul { list-style: none; padding: 0; margin-top: 10px; }
+nav a { color: white; text-decoration: none; padding: 5px 10px; transition: background 0.2s; }
+nav a:hover { background: #5a7590; }
+
+/* MAIN CONTENT */
+main { 
+    width: 90%; margin: 20px auto; padding: 20px; 
+    background: white; box-shadow: 0 0 10px rgba(0,0,0,0.05); 
+}
+section { margin-bottom: 30px; border-bottom: 1px dashed #ccc; padding-bottom: 15px; }
+section:last-of-type { border-bottom: none; }
+.meta { font-style: italic; color: #777; }
+.skill-list { list-style: square; columns: 1; padding-left: 20px; }
+
+/* COMUTARE LIMBĂ FIXĂ (Lateral Dreapta) */
+.en { display: none; } /* Ascunde EN inițial */
+.lang-toggle { 
+    position: fixed; bottom: 20px; right: 20px; z-index: 1001;
+}
+#lang-btn {
+    background: #007bff; color: white; border: none; 
+    padding: 10px 15px; border-radius: 5px; cursor: pointer;
+    font-weight: bold; transition: background 0.2s;
+}
+#lang-btn:hover { background: #0056b3; }
+
+/* FOOTER */
+footer { text-align: center; padding: 10px 0; background: #34495e; color: #ccc; font-size: 0.8em; }
+
+
+/* MEDIA QUERIES (RESPONSIVE) */
+@media (min-width: 600px) {
+    nav ul li { display: inline; margin: 0 10px; }
+    main { width: 85%; }
+    .skill-list { columns: 2; }
+}
+
+@media (min-width: 1024px) {
+    main { width: 750px; }
+    .skill-list { columns: 3; }
+}
